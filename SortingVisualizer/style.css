@@ -1,0 +1,74 @@
+/* General Page Style */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Controls */
+.controls {
+    margin: 20px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Speed Slider */
+#speedControl {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* Array Container */
+#array-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 400px;
+    margin: 20px;
+    border: 2px solid #ccc;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+/* Array Bars */
+.array-bar {
+    width: 20px;
+    margin: 0 2px;
+    background-color: #4CAF50;
+    transition: all 0.2s ease;
+}
+
+/* Bar Colors for Sorting States */
+.array-bar.comparing {
+    background-color: red;
+}
+
+.array-bar.sorted {
+    background-color: blue;
+}
+
+.array-bar.default {
+    background-color: #4CAF50;
+}
